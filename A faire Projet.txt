@@ -1,0 +1,10 @@
+NOK refaire win_tie() propre (uniquement signe)
+OK séparer les IA dans 3 fonctions
+OK supprimer total_game()
+NOK corriger l’indentation dans IA difficile
+OK supprimer tout code dupliqué (IA facile/moyenne/difficile)
+Optionnel (mais très bon)
+
+OK séparer le code en modules
+NOK améliorer les boucles avec des listes de cases vides
+OK ajouter des prints pour l’IA difficile
